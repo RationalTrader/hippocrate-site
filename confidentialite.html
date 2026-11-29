@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Données Google Health utilisées par Hippocrate, stockage et contrôle de l’accès.">
+  <title>Politique de confidentialité – Hippocrate</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">Hippocrate</a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="confidentialite.html" aria-current="page">Confidentialité</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="policy">
+      <h1>Politique de confidentialité</h1>
+      <p class="date">Mise à jour le <time datetime="2026-11-29">29 novembre 2026</time></p>
+      <p class="lead">Cette politique décrit comment Hippocrate accède aux données Google Health et les utilise dans OpenCode.</p>
+
+      <section aria-labelledby="donnees">
+        <h2 id="donnees">Données et finalité</h2>
+        <p>Le titulaire du compte donne son consentement à Google pour un accès en lecture seule. Le serveur consulte l’activité, le sommeil, la fréquence cardiaque au repos et les pesées individuelles. Ces données servent à afficher les mesures et à répondre aux demandes du titulaire dans OpenCode.</p>
+      </section>
+
+      <section aria-labelledby="stockage">
+        <h2 id="stockage">Stockage et traitement</h2>
+        <p>Le serveur enregistre les mesures synchronisées dans une base SQLite sur l’ordinateur du titulaire. Les jetons OAuth sont conservés dans un dossier local distinct. Les autorisations du système d’exploitation protègent l’accès à ces fichiers. Le titulaire peut supprimer ses copies locales et leurs sauvegardes.</p>
+        <p>Lors d’une consultation, les mesures renvoyées par le serveur peuvent être incluses dans la conversation OpenCode. Si le titulaire choisit un modèle hébergé, son fournisseur peut recevoir les mesures utiles à la réponse. Leur traitement et leur conservation dépendent du fournisseur et des réglages choisis.</p>
+      </section>
+
+      <section aria-labelledby="retrait">
+        <h2 id="retrait">Retrait de l’accès et suppression</h2>
+        <p>Pour arrêter les synchronisations, le titulaire peut <a href="https://myaccount.google.com/permissions">retirer l’accès d’Hippocrate dans son compte Google</a>. Pour effacer les informations déjà copiées sur son ordinateur, il peut supprimer la base locale, les sauvegardes et les fichiers d’autorisation. Les informations déjà présentes dans les conversations se gèrent séparément dans OpenCode et, le cas échéant, auprès du fournisseur du modèle.</p>
+      </section>
+
+      <section aria-labelledby="contact">
+        <h2 id="contact">Contact</h2>
+        <p>Pour toute question concernant ses données, le titulaire peut utiliser l’adresse d’assistance affichée par Google sur l’écran de consentement d’Hippocrate.</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
